@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsividade</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        font-family: cursive;
+      }
+
+      .menu-mobile {
+        display: none;
+      }
+
+      .menu-desktop {
+        height: 50px;
+        background-color: black;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+
+      span {
+        font-size: 32px;
+      }
+
+      .menu-desktop ul {
+        display: flex;
+        list-style: none;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+
+      .menu-desktop ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-size: 18px;
+        transition: all 0.4s;
+      }
+
+      .menu-mobile {
+        color: #fff;
+        background-color: black;
+        padding: 10px;
+      }
+
+      .menu-mobile > div {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .menu-hamburger {
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: flex;
+        flex-direction: column;
+        gap: 6px; 
+        padding: 10px;
+      }
+
+      .menu-hamburger span {
+        background-color: #fff; 
+        display: block;
+        height: 2px; 
+        width: 25px; 
+        transition: all 0.3s ease; 
+      }
+      .menu-desktop ul li a:hover {
+        font-size: 20px;
+      }
+
+      @media screen and (max-width: 768px) {
+        .menu-desktop {
+          display: none;
+        }
+
+        .menu-mobile {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="menu-desktop">
+      <span>Logo.</span>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav class="menu-mobile">
+      <div>
+        <span>Logo.</span>
+        <div class="menu-hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Contact</a></li>
+      </ul>
+    </nav>
+  </body>
+</html>

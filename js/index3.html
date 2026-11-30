@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      // ex1
+
+      // let n1 = Number(prompt("Digite o n1:"));
+      // let n2 = Number(prompt("Digite o n2:"));
+
+      // console.log("N1 = " + n1)
+      // console.log("N2 = " + n2)
+      // let soma = n1 + n2
+      // let media = (soma)/2
+      // console.log("media = " + media)
+
+      //Ex2
+      //   let letra = prompt("Digite uma letra");
+
+      //   if ((letra >= "A" && letra <= "Z") || (letra >= "a" && letra <= "z"))
+      //     console.log("Faz parte do alf")
+      //   else
+      //     console.log("Nao Faz parte do alf")
+
+      // ex3
+
+
+    //   let t;
+    //   for (let i = 0; i < numeros.length; i++) {
+    //     for (let j = 0; j < numeros.length; j++) {
+    //       if (numeros[i] < numeros[j]) {
+    //         t = numeros[i];
+    //         numeros[i] = numeros[j];
+    //         numeros[j] = t;
+    //       }
+    //     }
+    //   }
+    //   console.log(numeros);
+
+    //   for (let i = 0; i < numeros.length; i++)
+    //     console.log(numeros[i] * numeros[i]);
+
+
+    //ex4
+
+    function soma(n1, n2)
+    {
+        return n1 + n2
+    }
+
+    
+    function sub(n1, n2)
+    {
+        return n1 - n2
+    }
+
+    
+    function mult(n1, n2)
+    {
+        return n1 * n2
+    }
+
+    
+    function div(n1, n2)
+    {
+        return n1 / n2
+    }
+
+    let n1 = Number(prompt("Numero 1:"))
+    let n2 = Number(prompt("Numero 2:"))
+
+    let resSoma = soma(n1, n2)
+    let resSub = sub(n1, n2)
+    let resMult = mult(n1, n2)
+    let resDiv = div(n1, n2)
+
+    console.log(`Soma = ${resSoma}
+Sub = ${resSub}
+Mult = ${resMult}
+Div = ${resDiv}
+`)
+    </script>
+  </body>
+</html>

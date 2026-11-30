@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: #000;
+            color: yellow;
+            font-size: 132px;
+            font-weight: bold;
+            font-family: monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span id="h">00</span>:
+        <span id="m">00</span>:
+        <span id="s"">00</span>
+    </div>
+    <script>
+        actualizarHora();
+        
+        function actualizarHora()
+        {
+                let data = new Date
+                h.innerText = data.getHours()
+                m.innerText = data.getMinutes()
+                s.innerText = data.getSeconds()
+        }
+
+        setInterval(() => {
+            actualizarHora()
+        }, 1000);
+
+
+    </script>
+</body>
+</html>

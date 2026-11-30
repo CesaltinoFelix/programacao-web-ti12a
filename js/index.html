@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .container {
+        border: 4px dashed #fff;
+        width: 500px;
+        height: 500px;
+        gap: 10px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 0px;
+      }
+
+      .caixa {
+        width: 150px;
+        height: 150px;
+        background-color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 96px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+      <div class="caixa"></div>
+    </div>
+
+    <script>
+      let jogador = "X";
+
+      let caixas = document.getElementsByClassName("caixa");
+
+      for (let i = 0; i < caixas.length; i++) {
+        caixas[i].addEventListener("click", () => {
+          if (jogador == "X") {
+            caixas[i].textContent = "X";
+            jogador = "O";
+          } else {
+            caixas[i].textContent = "O";
+            jogador = "X";
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
